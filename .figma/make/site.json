@@ -1,0 +1,10 @@
+{
+  "description": "Explore a drift competition league celebrating legendary cars across three eras, discover events and submit driver registration interest.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
